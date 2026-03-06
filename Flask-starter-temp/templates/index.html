@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Home — Flask Starter{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Welcome to Flask Starter 🚀</h1>
+    <p>A clean, minimal template to kickstart your Flask projects.</p>
+    <a href="{{ url_for('contact') }}" class="btn">Get in Touch</a>
+</section>
+
+<section class="features">
+    {% for feature in features %}
+    <div class="card">
+        <div class="card-icon">{{ feature.icon }}</div>
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.desc }}</p>
+    </div>
+    {% endfor %}
+</section>
+{% endblock %}
